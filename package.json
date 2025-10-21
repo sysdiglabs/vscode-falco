@@ -19,10 +19,10 @@
 	],
 	"icon": "fileicons/images/falco.png",
 	"activationEvents": [
-		"onCommand:vscode-falco.validateRule",
-		"onLanguage:rules"
+		"onLanguage:rules",
+		"onCommand:vscode-falco.validateRule"
 	],
-	"main": "./out/extension.js",
+	"main": "./out/client/extension.js",
 	"contributes": {
 		"commands": [
 			{
@@ -79,23 +79,31 @@
 	},
 	"scripts": {
 		"vscode:prepublish": "npm run compile",
-		"compile": "tsc -p ./",
+		"compile": "tsc -b",
 		"lint": "eslint src --ext ts",
-		"watch": "tsc -watch -p ./",
+		"watch": "tsc -b -w",
 		"pretest": "npm run compile && npm run lint",
 		"test": "node ./out/test/runTest.js"
 	},
+	"dependencies": {
+		"@types/js-yaml": "^4.0.9",
+		"@types/sinon": "^17.0.4",
+		"js-yaml": "^4.1.0",
+		"sinon": "^21.0.0",
+		"vscode-languageclient": "^9.0.1",
+		"vscode-languageserver": "^9.0.1",
+		"vscode-languageserver-textdocument": "^1.0.11"
+	},
 	"devDependencies": {
+		"@types/mocha": "^10.0.1",
+		"@types/node": "^20.6.0",
 		"@types/vscode": "^1.50.0",
-		"@types/glob": "^7.1.3",
-		"@types/mocha": "^8.0.0",
-		"@types/node": "^12.11.7",
-		"eslint": "^7.9.0",
-		"@typescript-eslint/eslint-plugin": "^4.1.1",
-		"@typescript-eslint/parser": "^4.1.1",
-		"glob": "^7.1.6",
-		"mocha": "^8.1.3",
-		"typescript": "^4.0.2",
+		"@typescript-eslint/eslint-plugin": "^6.7.2",
+		"@typescript-eslint/parser": "^6.7.2",
+		"eslint": "^8.49.0",
+		"glob": "^10.3.4",
+		"mocha": "^10.2.0",
+		"typescript": "^5.2.2",
 		"vscode-test": "^1.4.0"
 	}
 }

@@ -205,6 +205,94 @@
       "prefix": "ka.verb",
       "body": "ka.verb",
       "description": "The action being performed."
+    },
+    {
+      "prefix": "ct.",
+      "body": [
+        "${1|ct.id,ct.name,ct.image,ct.image.id,ct.image.repo,ct.image.tag,ct.image.digest,ct.label,ct.labels,ct.mount,ct.mounts,ct.port,ct.ports,ct.privileged,ct.vol,ct.vols|}",
+        "$0"
+      ],
+      "description": "`ct` Field Class: Access Container Events."
+    },
+    {
+      "prefix": "ct.id",
+      "body": "ct.id",
+      "description": "The container id."
+    },
+    {
+      "prefix": "ct.name",
+      "body": "ct.name",
+      "description": "The container name."
+    },
+    {
+      "prefix": "ct.image",
+      "body": "ct.image",
+      "description": "The container image."
+    },
+    {
+      "prefix": "ct.image.id",
+      "body": "ct.image.id",
+      "description": "The container image id."
+    },
+    {
+      "prefix": "ct.image.repo",
+      "body": "ct.image.repo",
+      "description": "The container image repository."
+    },
+    {
+      "prefix": "ct.image.tag",
+      "body": "ct.image.tag",
+      "description": "The container image tag."
+    },
+    {
+      "prefix": "ct.image.digest",
+      "body": "ct.image.digest",
+      "description": "The container image digest."
+    },
+    {
+      "prefix": "ct.label",
+      "body": "ct.label[$0]",
+      "description": "The container label."
+    },
+    {
+      "prefix": "ct.labels",
+      "body": "ct.labels",
+      "description": "The container labels."
+    },
+    {
+      "prefix": "ct.mount",
+      "body": "ct.mount[$0]",
+      "description": "The container mount."
+    },
+    {
+      "prefix": "ct.mounts",
+      "body": "ct.mounts",
+      "description": "The container mounts."
+    },
+    {
+      "prefix": "ct.port",
+      "body": "ct.port[$0]",
+      "description": "The container port."
+    },
+    {
+      "prefix": "ct.ports",
+      "body": "ct.ports",
+      "description": "The container ports."
+    },
+    {
+      "prefix": "ct.privileged",
+      "body": "ct.privileged",
+      "description": "The container privileged flag."
+    },
+    {
+      "prefix": "ct.vol",
+      "body": "ct.vol[$0]",
+      "description": "The container volume."
+    },
+    {
+      "prefix": "ct.vols",
+      "body": "ct.vols",
+      "description": "The container volumes."
     }
   ]
 }
